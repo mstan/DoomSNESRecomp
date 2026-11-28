@@ -41,7 +41,7 @@ correctness-reference compositor separately with
 `cmake -S . -B build-frame-lle -DCMAKE_BUILD_TYPE=Release -DSNESRECOMP_FRAME_IMPL=LLE`,
 then `cmake --build build-frame-lle`. Selection is fixed at build time.
 LLE can reduce performance; it remains available for correctness checks. Other
-platforms keep LLE defaults, and existing CMake cache selections are preserved.
+platforms use host-native HLE by default. Existing explicit CMake selections are preserved.
 See [HLE defaults and opt-out](snesrecomp/docs/HLE_DEFAULTS.md).
 
 The reviewed native-view, uncapped Windows route measured 250.122 to 443.316 FPS
